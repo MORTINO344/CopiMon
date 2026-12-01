@@ -1,6 +1,7 @@
 import random
 import pygame
 from pathlib import Path
+#MARTÍN ENCALADA, INTRODUCCIÓN A LA PROGRAMACIÓN 
 #? Ruta base del proyecto o ejecutable
 BASE_DIR = Path(__file__).resolve().parent
 #TODO ---------------------------------------------------------------------------- #
